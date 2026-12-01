@@ -1,0 +1,10 @@
+{
+  "name": "airboxhq/airbox-php-example",
+  "description": "Send a WhatsApp message with Airbox from PHP.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "airboxhq/airbox-php": "^0.1"
+  }
+}
