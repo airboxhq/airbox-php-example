@@ -2,7 +2,7 @@
 
 require __DIR__.'/vendor/autoload.php';
 
-$client = new Airbox\Client(getenv('WHATSAPP_API_KEY'));
+$client = new Airbox\Client(getenv('AIRBOX_API_KEY'));
 
 $data = $client->messages->send([
     'to' => '+77011234567',
