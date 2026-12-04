@@ -5,6 +5,6 @@
   "license": "MIT",
   "require": {
     "php": "^8.1",
-    "airboxhq/airbox-php": "^0.1"
+    "airboxhq/airbox-php": "^0.2"
   }
 }

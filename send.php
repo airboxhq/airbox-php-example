@@ -4,13 +4,10 @@ require __DIR__.'/vendor/autoload.php';
 
 $client = new Airbox\Client(getenv('AIRBOX_API_KEY'));
 
-$data = $client->messages->send([
+$data = $client->messages->sendText([
     'to' => '+77011234567',
+    'body' => 'Hello! Your order #1042 is ready, and you can pick it up today until 8 pm.',
     'channel' => 'whatsapp',
-    'type' => 'text',
-    'text' => [
-        'body' => 'Hello! Your order #1042 is ready, and you can pick it up today until 8 pm.',
-    ],
 ], ['idempotency_key' => 'order-1042']);
 
 print_r($data);
